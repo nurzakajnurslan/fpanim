@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unpack
-        run: unzip -q fpanim-src.zip
+        run: unzip -q "fpanim-src*.zip"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
